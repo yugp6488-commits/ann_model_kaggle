@@ -1,0 +1,20 @@
+# Raw competition data and generated model outputs are reproducible locally.
+data/
+artifacts/
+artifacts_advanced/
+artifacts_improved/
+artifacts_final/
+.mplconfig/
+
+# Python/Jupyter environment files
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/

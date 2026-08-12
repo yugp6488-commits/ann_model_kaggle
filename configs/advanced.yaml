@@ -1,0 +1,9 @@
+# Documented advanced run profile. Config is intentionally code-native today,
+# avoiding an extra configuration dependency; this file records recommended values.
+model: ensemble_ann_plus_monotonic_alignment
+ann_hidden_sizes: [256, 128, 64, 32]
+dropout: 0.15
+ensemble_seeds: [42, 314, 2718]
+alignment: {stride: 4, max_step: 3, transition_penalty: 0.15}
+uncertainty: {conformal_coverage: 0.90}
+validation: {split: GroupKFold, holdout_fraction: 0.30}
